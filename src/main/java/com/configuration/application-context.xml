@@ -14,7 +14,7 @@
      
      <bean id="project" class="springcore.SetterAndConstructorInjection.Project">
      
-     <property name="projectName" value="Hospital Management System"></property>
+     <property name="projectName" value="Employee Management System"></property>
      <property name="duration" value="6 months"></property>
      <property name="manager" ref="manager"></property>
      
